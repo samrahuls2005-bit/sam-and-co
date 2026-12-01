@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 import "./OrdersTracking.css";
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://sam-and-co.onrender.com/api";
 const PRODUCT_API = `${API_BASE}/products`;
 const LOGIN_API = `${API_BASE}/admin/login`;
 const ORDER_API = `${API_BASE}/orders`;
